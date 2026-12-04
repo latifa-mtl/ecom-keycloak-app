@@ -34,7 +34,7 @@ Keycloak est accessible sur `http://localhost:8080`.
 
 Au premier accès, on crée le compte admin, puis on se connecte à la console d'administration.
 
-![Interface de connexion Keycloak](assets/interface-login-keycloak.png)
+![Interface de connexion Keycloak](assets/interface_login_keyclock.png)
 
 ### 3. Création d'un Realm
 
