@@ -89,3 +89,11 @@ Content-Type: application/x-www-form-urlencoded
 La réponse contient un **Access Token** (accès aux ressources, durée courte) et un **Refresh Token** (renouvellement de l'Access Token, durée plus longue).
 
 ---
+
+PART2:
+
+spring security par defaut page login 
+![img_1.png](img_1.png)
+
+list produit apres sec config (disable spring sec and csrf)
+![img.png](img.png)
