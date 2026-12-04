@@ -112,3 +112,9 @@ dans clients activer client authentication, services account roles afin d affixh
 
 secret client via test postman
 ![img_7.png](img_7.png)
+
+acces list products avec bearer token from postman
+![img_8.png](img_8.png)
+
+see the authority of user 2 through postman api/auth user2 token through the realm
+![img_9.png](img_9.png)
