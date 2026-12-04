@@ -97,3 +97,9 @@ spring security par defaut page login
 
 list produit apres sec config (disable spring sec and csrf)
 ![img.png](img.png)
+
+angular product fonctionne
+![img_2.png](img_2.png)
+
+angular customer fonctionne
+![img_3.png](img_3.png)
