@@ -103,3 +103,12 @@ angular product fonctionne
 
 angular customer fonctionne
 ![img_3.png](img_3.png)
+
+access keycloak from postman with the grant type pasword user1
+![img_4.png](img_4.png)
+
+dans clients activer client authentication, services account roles afin d affixher credentials interface keycloak
+![img_6.png](img_6.png)
+
+secret client via test postman
+![img_7.png](img_7.png)
